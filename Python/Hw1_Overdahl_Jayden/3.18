@@ -1,0 +1,9 @@
+3.18
+
+Show that 2^(n+1) is O(2^n)
+
+2^n+1 = 2 * 2^n
+
+2 * 2^n <= C * 2^n
+
+2^(n+1) is O(2^n) for n > 0 where c = 2 
